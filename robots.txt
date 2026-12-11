@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wyfeet528-stack.github.io/sitemap.xml
